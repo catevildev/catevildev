@@ -10,8 +10,10 @@
 
 ## 👩‍💻 Sobre mim
 
-<img align="right" alt="MeowCast" height="280" src="./img/meow.png">
+<img align="right" alt="MeowCast" height="280" src="https://git-wrapped.com/api/github/wrapped-card?username=catevildev&theme=0">
 
+
+ㅤ
 - 💼 Desenvolvedor Full-Stack
 - 🎓 Análise e Desenvolvimento de Sistemas
 - ⚛️ Apaixonado por React, Laravel e Node.js
